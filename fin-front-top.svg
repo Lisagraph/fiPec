@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="fishTemplate_55x41" data-name="fishTemplate 55x41" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 30 22.64">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        opacity: .06;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: #131219;
+      }
+
+      .cls-3 {
+        opacity: .05;
+      }
+
+      .cls-4 {
+        opacity: .15;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-8);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-7);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-9);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-14 {
+        fill: url(#linear-gradient-10);
+      }
+
+      .cls-15 {
+        fill: url(#linear-gradient-11);
+      }
+
+      .cls-16 {
+        fill: url(#linear-gradient-12);
+      }
+
+      .cls-17 {
+        fill: url(#linear-gradient-13);
+      }
+
+      .cls-18 {
+        fill: url(#linear-gradient-19);
+      }
+
+      .cls-19 {
+        fill: url(#linear-gradient-14);
+      }
+
+      .cls-20 {
+        fill: url(#linear-gradient-20);
+      }
+
+      .cls-21 {
+        fill: url(#linear-gradient-15);
+      }
+
+      .cls-22 {
+        fill: url(#linear-gradient-16);
+      }
+
+      .cls-23 {
+        fill: url(#linear-gradient-17);
+      }
+
+      .cls-24 {
+        fill: url(#linear-gradient-18);
+      }
+
+      .cls-25 {
+        opacity: .71;
+      }
+
+      .cls-26 {
+        fill: #fec900;
+      }
+
+      .cls-27 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="19.24" y1="13.87" x2="19.37" y2="13.87" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#2a41a5" stop-opacity="0"/>
+      <stop offset=".29" stop-color="#2a41a5" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f8d608"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="11.72" y1="13.27" x2="13.34" y2="13.27" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="13.24" y1="14.3" x2="14.58" y2="14.3" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="11.3" y1="13.23" x2="15.43" y2="13.23" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="13.1" y1="12" x2="14.52" y2="12" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="12.73" y1="12.63" x2="16.75" y2="12.63" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-7" x1="12.71" y1="14.17" x2="16.44" y2="14.17" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-8" x1="14.27" y1="14.94" x2="15.53" y2="14.94" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-9" x1="10.37" y1="14.34" x2="19.47" y2="14.34" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-10" x1="14.4" y1="15.26" x2="15.42" y2="15.26" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-11" x1="10.37" x2="19.47" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-12" x1="10.37" y1="13.27" x2="19.47" y2="13.27" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-13" x1="10.37" y1="14.3" x2="19.47" y2="14.3" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-14" x1="10.37" y1="13.23" x2="19.47" y2="13.23" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-15" x1="10.37" y1="12" x2="19.47" y2="12" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-16" x1="10.37" y1="12.63" x2="19.47" y2="12.63" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-17" x1="10.37" y1="14.17" x2="19.47" y2="14.17" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-18" x1="10.37" y1="14.94" x2="19.47" y2="14.94" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-19" x1="10.37" y1="14.34" x2="19.47" y2="14.34" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-20" x1="10.37" y1="15.26" x2="19.47" y2="15.26" xlink:href="#linear-gradient"/>
+    <clipPath id="clippath">
+      <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.07"/>
+    </clipPath>
+  </defs>
+  <g id="fin-front-top">
+    <path class="cls-13" d="M19.24,13.92s.09-.04.13-.07c-.01-.02-.02-.03-.02-.02C19.32,13.86,19.28,13.89,19.24,13.92Z"/>
+    <path class="cls-12" d="M13.12,13.57c.07.01.14.03.22.05-.57-.18-1.11-.4-1.62-.69q.25.21.5.42C12.52,13.42,12.82,13.5,13.12,13.57Z"/>
+    <path class="cls-11" d="M13.24,14.12q.25.17.51.33c.28,0,.56.02.83.04C14.13,14.4,13.67,14.28,13.24,14.12Z"/>
+    <path class="cls-10" d="M15.43,13.91c-.68-.17-1.35-.32-2.03-.5-.74-.19-1.41-.55-2.1-.86q.2.19.41.37c.97.33,1.95.68,2.96.88Q15.05,13.84,15.43,13.91Z"/>
+    <path class="cls-7" d="M14.52,12.25c-.69-.33-1.35-.59-1.42-.47Q13.82,11.99,14.52,12.25Z"/>
+    <path class="cls-8" d="M13.09,11.8s0,0,0,0c-.01.13-.16.18-.36.19.94.24,1.87.52,2.76.89q.64.27,1.26.57c-.17-.09-.32-.18-.48-.28-.04-.01-.08-.03-.12-.05C15.15,12.63,14.12,12.21,13.09,11.8Z"/>
+    <path class="cls-6" d="M12.71,13.74q.19.14.38.28c1.1.28,2.23.42,3.35.57C15.19,14.37,13.9,14.22,12.71,13.74Z"/>
+    <path class="cls-5" d="M14.27,14.84s.03.04.04.07c.02.04.05.08.07.12.37,0,.76,0,1.15-.02C15.11,14.98,14.69,14.92,14.27,14.84Z"/>
+    <path class="cls-9" d="M19.38,13.86c-.41.27-.83.29-1.25.18-.23-.05-.46-.13-.69-.23.3.17.6.35.95.41-.55,0-1-.35-1.5-.55-.48-.22-.97-.44-1.46-.64-.91-.38-1.85-.69-2.78-1.03-.14,0-.31-.01-.47-.03-.08,0-.15-.01-.23-.02.38.12.76.25,1.15.36,1.66.43,3.25,1.1,4.7,2.03-1.2-.66-2.45-1.23-3.76-1.6-1.09-.27-2.14-.65-3.19-1.05-.16-.04-.32-.07-.48-.07,0,.08.06.14.11.19q.15.13.29.26c.69.16,1.62.53,2.28.79.51.22,1.04.32,1.58.44-.15-.05-.3-.1-.43-.15-1.05-.38-2.55-.9-3.58-1.29,1.23.32,2.44.72,3.64,1.13,1.17.48,2.44.78,3.5,1.5-.69-.39-1.77-.73-2.69-1.04-.7-.11-1.42-.16-2.07-.44-.66-.24-1.55-.64-2.21-.92q.22.21.45.42c.76.19,1.46.54,2.2.74.76.22,1.53.42,2.26.72.68.15,1.35.38,1.99.68-.99-.38-1.98-.64-3.04-.71-.2-.03-.39-.08-.59-.12-.14.03-.29.02-.43,0-.43-.04-.85-.15-1.24-.33q.14.11.28.21c1.34.35,2.81.48,4.12.94.28.04.56.08.84.12-.77-.01-1.55-.05-2.32-.15-.43.07-.89.06-1.33-.01.09.05.17.11.24.18,1.1.04,2.22.13,3.3.24-.35.03-.7.04-1.05.04-.27.04-.52.1-.78.19-.33.12-.71.27-1.08.2.19.31.41.6.65.86.29.3.63.57,1.02.69.15.05.31.07.46.07.39-.24.57-.71,1.02-.84-.13.15-.31.35-.42.51-.12.17-.32.28-.52.32.23-.02.46-.11.63-.26.13-.12.22-.27.35-.38.34-.28.83-.24,1.27-.19-.2-.11-.39-.3-.57-.44-.27-.22-.54-.54-.45-.88.05-.17.19-.31.36-.38.16-.08.34-.1.52-.11.14-.01.27-.04.39-.09C19.58,14.21,19.44,13.95,19.38,13.86ZM15.06,15.92c.32-.03.6-.18.88-.32-.38.08-.76.13-1.16.08.96-.11,1.88-.6,2.85-.39-.37,0-.72.08-1.08.17C16.07,15.7,15.62,16.06,15.06,15.92ZM15.35,16.23c.73-.4,1.52-.62,2.32-.83-.24.14-.48.26-.73.36-.42.28-.81.59-1.31.69.23-.15.45-.32.68-.47C16,16.07,15.68,16.15,15.35,16.23ZM17.29,16.33c-.1.12-.2.25-.28.36-.14.19-.38.31-.61.33.17-.1.3-.24.42-.38-.2.11-.41.21-.64.25.49-.31.95-.75,1.54-.84C17.57,16.13,17.43,16.23,17.29,16.33ZM16.99,16.08c-.29.32-.59.65-1.03.7.19-.11.35-.26.5-.4-.19.09-.38.17-.59.22.61-.38,1.19-.85,1.91-1.01C17.51,15.74,17.25,15.92,16.99,16.08Z"/>
+    <path class="cls-14" d="M15.42,15.19c-.34,0-.68-.03-1.02-.1q.09.17.2.34C14.88,15.39,15.15,15.29,15.42,15.19Z"/>
+    <path class="cls-15" d="M19.24,13.92s.09-.04.13-.07c-.01-.02-.02-.03-.02-.02C19.32,13.86,19.28,13.89,19.24,13.92Z"/>
+    <path class="cls-16" d="M13.12,13.57c.07.01.14.03.22.05-.57-.18-1.11-.4-1.62-.69q.25.21.5.42C12.52,13.42,12.82,13.5,13.12,13.57Z"/>
+    <path class="cls-17" d="M13.24,14.12q.25.17.51.33c.28,0,.56.02.83.04C14.13,14.4,13.67,14.28,13.24,14.12Z"/>
+    <path class="cls-19" d="M15.43,13.91c-.68-.17-1.35-.32-2.03-.5-.74-.19-1.41-.55-2.1-.86q.2.19.41.37c.97.33,1.95.68,2.96.88Q15.05,13.84,15.43,13.91Z"/>
+    <path class="cls-21" d="M14.52,12.25c-.69-.33-1.35-.59-1.42-.47Q13.82,11.99,14.52,12.25Z"/>
+    <path class="cls-22" d="M13.09,11.8s0,0,0,0c-.01.13-.16.18-.36.19.94.24,1.87.52,2.76.89q.64.27,1.26.57c-.17-.09-.32-.18-.48-.28-.04-.01-.08-.03-.12-.05C15.15,12.63,14.12,12.21,13.09,11.8Z"/>
+    <path class="cls-23" d="M12.71,13.74q.19.14.38.28c1.1.28,2.23.42,3.35.57C15.19,14.37,13.9,14.22,12.71,13.74Z"/>
+    <path class="cls-24" d="M14.27,14.84s.03.04.04.07c.02.04.05.08.07.12.37,0,.76,0,1.15-.02C15.11,14.98,14.69,14.92,14.27,14.84Z"/>
+    <path class="cls-18" d="M19.38,13.86c-.41.27-.83.29-1.25.18-.23-.05-.46-.13-.69-.23.3.17.6.35.95.41-.55,0-1-.35-1.5-.55-.48-.22-.97-.44-1.46-.64-.91-.38-1.85-.69-2.78-1.03-.14,0-.31-.01-.47-.03-.08,0-.15-.01-.23-.02.38.12.76.25,1.15.36,1.66.43,3.25,1.1,4.7,2.03-1.2-.66-2.45-1.23-3.76-1.6-1.09-.27-2.14-.65-3.19-1.05-.16-.04-.32-.07-.48-.07,0,.08.06.14.11.19q.15.13.29.26c.69.16,1.62.53,2.28.79.51.22,1.04.32,1.58.44-.15-.05-.3-.1-.43-.15-1.05-.38-2.55-.9-3.58-1.29,1.23.32,2.44.72,3.64,1.13,1.17.48,2.44.78,3.5,1.5-.69-.39-1.77-.73-2.69-1.04-.7-.11-1.42-.16-2.07-.44-.66-.24-1.55-.64-2.21-.92q.22.21.45.42c.76.19,1.46.54,2.2.74.76.22,1.53.42,2.26.72.68.15,1.35.38,1.99.68-.99-.38-1.98-.64-3.04-.71-.2-.03-.39-.08-.59-.12-.14.03-.29.02-.43,0-.43-.04-.85-.15-1.24-.33q.14.11.28.21c1.34.35,2.81.48,4.12.94.28.04.56.08.84.12-.77-.01-1.55-.05-2.32-.15-.43.07-.89.06-1.33-.01.09.05.17.11.24.18,1.1.04,2.22.13,3.3.24-.35.03-.7.04-1.05.04-.27.04-.52.1-.78.19-.33.12-.71.27-1.08.2.19.31.41.6.65.86.29.3.63.57,1.02.69.15.05.31.07.46.07.39-.24.57-.71,1.02-.84-.13.15-.31.35-.42.51-.12.17-.32.28-.52.32.23-.02.46-.11.63-.26.13-.12.22-.27.35-.38.34-.28.83-.24,1.27-.19-.2-.11-.39-.3-.57-.44-.27-.22-.54-.54-.45-.88.05-.17.19-.31.36-.38.16-.08.34-.1.52-.11.14-.01.27-.04.39-.09C19.58,14.21,19.44,13.95,19.38,13.86ZM15.06,15.92c.32-.03.6-.18.88-.32-.38.08-.76.13-1.16.08.96-.11,1.88-.6,2.85-.39-.37,0-.72.08-1.08.17C16.07,15.7,15.62,16.06,15.06,15.92ZM15.35,16.23c.73-.4,1.52-.62,2.32-.83-.24.14-.48.26-.73.36-.42.28-.81.59-1.31.69.23-.15.45-.32.68-.47C16,16.07,15.68,16.15,15.35,16.23ZM17.29,16.33c-.1.12-.2.25-.28.36-.14.19-.38.31-.61.33.17-.1.3-.24.42-.38-.2.11-.41.21-.64.25.49-.31.95-.75,1.54-.84C17.57,16.13,17.43,16.23,17.29,16.33ZM16.99,16.08c-.29.32-.59.65-1.03.7.19-.11.35-.26.5-.4-.19.09-.38.17-.59.22.61-.38,1.19-.85,1.91-1.01C17.51,15.74,17.25,15.92,16.99,16.08Z"/>
+    <path class="cls-20" d="M15.42,15.19c-.34,0-.68-.03-1.02-.1q.09.17.2.34C14.88,15.39,15.15,15.29,15.42,15.19Z"/>
+    <g class="cls-25">
+      <g>
+        <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.07"/>
+        <g class="cls-27">
+          <rect class="cls-26" x="17.99" y="14.16" width="1.56" height="2.13"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.04"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.04"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.04"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".8" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.03"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".79" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.02"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1.01"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".78" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry="1"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".77" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".99"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".76" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".98"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".75" ry=".97"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".96"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".74" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".95"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".73" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".94"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".72" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".93"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".92"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".71" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".91"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".7" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".9"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".69" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".89"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".88"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".68" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".87"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".67" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".86"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".66" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".85"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".84"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".84"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".84"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".65" ry=".84"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".64" ry=".84"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".64" ry=".83"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".64" ry=".83"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".64" ry=".82"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".63" ry=".82"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".63" ry=".82"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".63" ry=".81"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".62" ry=".81"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".62" ry=".81"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".62" ry=".8"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".62" ry=".8"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".61" ry=".8"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".61" ry=".79"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".61" ry=".79"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".61" ry=".78"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".6" ry=".78"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".6" ry=".78"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".6" ry=".77"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".59" ry=".77"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".59" ry=".77"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".59" ry=".76"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".59" ry=".76"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".58" ry=".75"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".58" ry=".75"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".58" ry=".75"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".57" ry=".74"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".57" ry=".74"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".57" ry=".74"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".57" ry=".73"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".56" ry=".73"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".56" ry=".73"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".56" ry=".72"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".55" ry=".72"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".55" ry=".71"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".55" ry=".71"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".55" ry=".71"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".54" ry=".7"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".54" ry=".7"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".54" ry=".7"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".53" ry=".69"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".53" ry=".69"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".53" ry=".69"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".53" ry=".68"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".52" ry=".68"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".52" ry=".67"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".52" ry=".67"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".52" ry=".67"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".51" ry=".66"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".51" ry=".66"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".51" ry=".66"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".5" ry=".65"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".5" ry=".65"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".5" ry=".65"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".5" ry=".64"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".49" ry=".64"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".49" ry=".63"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".49" ry=".63"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".48" ry=".63"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".48" ry=".62"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".48" ry=".62"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".48" ry=".62"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".47" ry=".61"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".47" ry=".61"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".47" ry=".61"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".46" ry=".6"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".46" ry=".6"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".46" ry=".59"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".46" ry=".59"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".45" ry=".59"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".45" ry=".58"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".45" ry=".58"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".44" ry=".58"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".44" ry=".57"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".44" ry=".57"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".44" ry=".57"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".43" ry=".56"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".43" ry=".56"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".43" ry=".55"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".42" ry=".55"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".42" ry=".55"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".42" ry=".54"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".42" ry=".54"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".41" ry=".54"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".41" ry=".53"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".41" ry=".53"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".41" ry=".53"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".4" ry=".52"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".4" ry=".52"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".4" ry=".51"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".39" ry=".51"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".39" ry=".51"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".39" ry=".5"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".39" ry=".5"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".38" ry=".5"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".38" ry=".49"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".38" ry=".49"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".37" ry=".48"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".37" ry=".48"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".37" ry=".48"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".37" ry=".47"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".36" ry=".47"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".36" ry=".47"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".36" ry=".46"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".35" ry=".46"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".35" ry=".46"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".35" ry=".45"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".35" ry=".45"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".34" ry=".44"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".34" ry=".44"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".34" ry=".44"/>
+          <ellipse class="cls-26" cx="18.77" cy="15.23" rx=".33" ry=".43"/>
+        </g>
+      </g>
+    </g>
+    <path class="cls-2" d="M17.82,15.03c-.03.23-.07.45-.06.67,0,.21.06.45.29.59.11.02.24-.01.34-.07s.18-.12.25-.19q.14-.13.28-.25s.05-.05.09-.07c.13-.06.3,0,.45,0,.21-.03.32-.21.32-.36,0-.23-.17-.46-.43-.59-.1-.05-.21-.08-.3-.14-.21-.15-.43-.59-.83-.45C17.87,14.29,17.86,14.8,17.82,15.03Z"/>
+    <path class="cls-4" d="M18.08,15.08c-.03.17-.06.33-.05.49,0,.16.04.33.21.43.09.02.18,0,.25-.04s.13-.09.19-.15q.1-.09.2-.18s.04-.04.06-.05c.1-.05.23,0,.34,0,.15-.02.23-.15.23-.27,0-.17-.12-.33-.32-.43-.07-.03-.15-.06-.21-.1-.16-.11-.32-.44-.62-.33C18.11,14.54,18.1,14.91,18.08,15.08Z"/>
+    <path class="cls-3" d="M18.43,15.15c-.01.08-.03.16-.02.24,0,.08.02.16.1.21.04,0,.09,0,.12-.02s.07-.05.09-.07t.1-.09s.02-.02.03-.03c.05-.02.11,0,.17,0,.07,0,.11-.07.11-.13,0-.08-.06-.16-.15-.21-.04-.01-.08-.03-.11-.05-.08-.05-.15-.21-.3-.16C18.45,14.88,18.44,15.07,18.43,15.15Z"/>
+    <rect id="NullLayer" class="cls-1" width="30" height="22.64"/>
+  </g>
+</svg>
